@@ -1,3 +1,7 @@
+## Vision
+
+_To be fleshed out. This section will evolve like the rest of the notes in the wiki_
+
 
 ## Loose Goals
 
